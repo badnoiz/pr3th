@@ -1,0 +1,842 @@
+    @font-face {
+        font-family: BalhattanRegular;
+        src: url(./fonts/BalhattanRegular.otf);}
+    p{
+        font-family: BalhattanRegular;
+        color: white;}
+    body{
+        background-color: #121212;
+    }
+
+    header {
+        display: grid;
+        grid-template-areas: 
+        "logo .  n1 n2 n3 n4 n5";
+        background-color: rgb(0, 0, 0);
+        padding: 1.5%;
+        position: fixed;
+        width: 96.7%;
+        top: 0;
+        left: 0;
+        z-index: 100;
+    align-items: center;}
+
+    .logo {
+        grid-area: logo;
+}
+
+    .nav1 {
+        grid-area: n1;
+        font-family: BalhattanRegular;
+        color: white;
+        text-align: center;
+        font-size: 1.8vw;}
+    .nav2 {
+        grid-area: n2;
+        font-family: BalhattanRegular;
+        color: white;
+        text-align: center;
+        font-size: 1.8vw;}
+    .nav3 {
+        grid-area: n3;
+        font-family: BalhattanRegular;
+        color: white;
+        text-align: center;
+        font-size: 1.8vw;}
+    .nav4 {
+        grid-area: n4;
+        font-family: BalhattanRegular;
+        color: white;
+        text-align: center;
+        font-size: 1.8vw;}
+    .nav5 {
+        grid-area: n5;
+        font-family: BalhattanRegular;
+        color: white;
+        text-align: center;
+        font-size: 1.8vw;}
+
+    main{
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        margin: 0;
+        padding: 0;}
+    .hero {
+        margin-top: 7%;
+        width: 100%;
+        height: 60%;
+        
+    }
+    .about{
+        margin-top: 10px;
+        width: 100%;
+        height: 60%;
+        display: grid;
+        grid-template-columns: 35% 35% 30%;
+        grid-template-areas: 
+        "txt txt foto"
+        "txt txt foto"
+        ". but foto";    }
+    .button1{
+        transition: transform 0.3s ease;
+        grid-area: but;
+        height: 45%;
+        width: 30%;
+        background-color: rgb(152, 30, 30);
+        border: white 1px solid;
+        color: white;
+        text-align: center;
+        font-size: 1.2vw;
+        font-family: BalhattanRegular;
+        margin-top: 10px;
+        border-radius: 15px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        background: linear-gradient(180deg, rgb(152, 30, 30) 00%, rgb(85, 17, 17) 100%);}
+    .abouttext{
+        width: 100%;
+        font-size: 1.3vw;
+        grid-area: txt;}
+    .aboutimg{
+        grid-area: foto;
+        height: 100%;
+        width: 100%;
+        border-radius: 45%;}
+    .members{
+        margin-top: 10px;
+        width: 100%;
+        height: 60%;
+        display: grid;
+        align-items: center;
+        justify-items: center;
+        grid-template-columns: 0.5fr 1fr 0.3fr 1fr 0.3fr 1fr 0.3fr 1fr 0.5fr;
+        grid-template-areas: 
+        ". member1 . member2 . member3 . member4 .";}
+    .member1 {
+        grid-area: member1;
+        width: 80%;
+        border-radius: 70px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: space-between;
+        border: 1px solid rgb(255, 0, 0);
+        box-shadow: 0 4px 20px rgba(255, 0, 0, 0.2);
+        padding: 20px 15px;
+        background: linear-gradient(180deg, #111111 00%, #3f1111 60%, rgb(255, 0, 0) 100%);
+
+    }
+    .foto {
+        width: 80%;
+        height: 60%;
+        }
+    .name {
+        font-size: 1.8vw;
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;}
+    .rol {
+        text-align: center;
+        font-size: 1vw;
+        width: 100%;}
+    .member2 {
+        grid-area: member2;
+        width: 80%;
+        border-radius: 70px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: space-between;
+        border: 1px solid rgb(255, 0, 0);
+        box-shadow: 0 4px 20px rgba(255, 0, 0, 0.2);
+        padding: 20px 15px;
+        background: linear-gradient(180deg, #111111 00%, #3f1111 60%, rgb(255, 0, 0) 100%);
+
+    }
+    .member3 {
+        grid-area: member3;
+        width: 80%;
+        border-radius: 70px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: space-between;
+        border: 1px solid rgb(255, 0, 0);
+        box-shadow: 0 4px 20px rgba(255, 0, 0, 0.2);
+        padding: 20px 15px;
+        background: linear-gradient(180deg, #111111 00%, #3f1111 60%, rgb(255, 0, 0) 100%);
+
+    }
+    .member4 {
+        grid-area: member4;
+        width: 80%;
+        border-radius: 70px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: space-between;
+        border: 1px solid rgb(255, 0, 0);
+        box-shadow: 0 4px 20px rgba(255, 0, 0, 0.2);
+        padding: 20px 15px;
+            background: linear-gradient(180deg, #111111 00%, #3f1111 60%, rgb(255, 0, 0) 100%);
+        
+    }
+    .albums{
+        margin-top: 10px;
+        width: 100%;
+        height: 70%;
+        display: grid;
+        grid-template-columns: 5% repeat(3 30%) 5%;
+        grid-template-areas: 
+        ". alb1 alb2 alb3 ."
+        ". alb4 alb5 alb6 .";
+        align-items: center;
+        justify-items: center;}
+    .album1 {
+        transition: transform 0.2s;
+        grid-area: alb1;
+        width: 90%;
+        background-color: black;
+        text-align: center;
+        border-radius: 10%;}
+    .album2 {
+        transition: transform 0.2s;
+        grid-area: alb2;
+        width: 90%;
+        background-color: black;
+        text-align: center;
+        border-radius: 10%;}
+    .album3 {
+        transition: transform 0.2s;
+        grid-area: alb3;
+        width: 90%;
+        background-color: black;
+        text-align: center;
+        border-radius: 10%;}
+    .album4 {
+        transition: transform 0.2s;
+            margin-top: 10%;
+        grid-area: alb4;
+        width: 90%;
+        background-color: black;
+        text-align: center;
+        border-radius: 10%;}
+    .album5 {
+        transition: transform 0.2s;
+            margin-top: 10%;
+        grid-area: alb5;
+        width: 90%;
+        background-color: black;
+        text-align: center;
+        border-radius: 10%;}
+    .album6 {
+        transition: transform 0.2s;
+            margin-top: 10%;
+        grid-area: alb6;
+        width: 90%;
+        background-color: black;
+        text-align: center;
+        border-radius: 10%;
+        margin-left: 5%;}
+    .albimg {
+        transition: transform 0.2s;
+        margin-top: 10%;
+        width: 70%;}
+    .albtxt{
+        transition: transform 0.2s;
+        font-size: 1.5vw;
+        padding: auto;}
+    .button2{
+        transition: transform 0.3s ease;
+        grid-area: but;
+        height: 45px;
+        width: 10%;
+        background-color: rgb(152, 30, 30);
+        border: white 1px solid;
+        color: white;
+        text-align: center;
+        font-size: 1.2vw;
+        font-family: BalhattanRegular;
+        margin-top: 10px;
+        border-radius: 15px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        background: linear-gradient(180deg, rgb(152, 30, 30) 00%, rgb(85, 17, 17) 100%);}
+    .dates {
+        margin-top: 10px;
+        width: 100%;
+        height: 70%;
+        display: grid;
+        grid-template-columns: 0.2fr 1fr 2.5fr 0.5fr 0.2fr;
+        grid-template-areas: 
+        ". event1 . buttik1 ."
+        ". event2 . buttik2 ."
+        ". event3 . buttik3 ."
+        ". event4 . buttik4 .";
+        align-items: center;
+        justify-items: start;}
+    .event1 {
+        grid-area: event1;}
+    .event2 {
+        grid-area: event2;}
+    .event3 {
+        grid-area: event3;}
+    .event4 {
+        grid-area: event4;}
+    .ticket1{
+        transition: transform 0.3s ease;
+        grid-area: buttik1;
+        width: 100%;
+        height: 30%;
+        background-color: rgb(0, 0, 0);
+        border: rgb(255, 0, 0) 1px solid;
+        color: white;
+        text-align: center;
+        font-size: 1.2vw;
+        font-family: BalhattanRegular;
+        border-radius: 15px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        background: linear-gradient(180deg, rgb(49, 49, 49) 00%, rgb(0, 0, 0) 100%);}
+    .ticket2{
+        transition: transform 0.3s ease;
+        grid-area: buttik2;
+        width: 100%;
+        height: 30%;
+        background-color: rgb(0, 0, 0);
+        border: rgb(255, 0, 0) 1px solid;
+        color: white;
+        text-align: center;
+        font-size: 1.2vw;
+        font-family: BalhattanRegular;
+        border-radius: 15px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        background: linear-gradient(180deg, rgb(49, 49, 49) 00%, rgb(0, 0, 0) 100%);}
+    .ticket3{
+        transition: transform 0.3s ease;
+        grid-area: buttik3;
+        width: 100%;
+        height: 30%;
+        background-color: rgb(0, 0, 0);
+        border: rgb(255, 0, 0) 1px solid;
+        color: white;
+        text-align: center;
+        font-size: 1.2vw;
+        font-family: BalhattanRegular;
+        border-radius: 15px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        background: linear-gradient(180deg, rgb(49, 49, 49) 00%, rgb(0, 0, 0) 100%);}
+    .ticket4{
+        transition: transform 0.3s ease;
+        grid-area: buttik4;
+        width: 100%;
+        height: 30%;
+        background-color: rgb(0, 0, 0);
+        border: rgb(255, 0, 0) 1px solid;
+        color: white;
+        text-align: center;
+        font-size: 1.2vw;
+        font-family: BalhattanRegular;
+        border-radius: 15px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        background: linear-gradient(180deg, rgb(49, 49, 49) 00%, rgb(0, 0, 0) 100%);}
+    .galery{
+        margin-top: 10px;
+        width: 100%;
+        display: grid;
+        grid-template-columns: 5% repeat(3 30%) 5%;
+        grid-template-areas: 
+        ". fotog1 fotog2 fotog3 ."
+        ". fotog4 fotog5 fotog6 ."
+        ". fotog7 fotog8 fotog9 .";
+        align-items: center;
+    }
+    .f1{
+        width: 99%;
+        height: 99%;
+        grid-area: fotog1;
+        border: 1px solid red;
+    }
+    .f2{
+        width: 99%;
+        height: 99%;
+        grid-area: fotog2;
+        border: 1px solid red;
+    }
+    .f3{
+        width: 99%;
+        height: 99%;
+        grid-area: fotog3;
+        border: 1px solid red;
+    }
+    .f4{
+        width: 99%;
+        height: 99%;
+        grid-area: fotog4;
+        border: 1px solid red;
+    }
+    .f5{
+        width: 99%;
+        height: 99%;
+        grid-area: fotog5;
+        border: 1px solid red;
+    }
+    .f6{
+        width: 99%;
+        height: 99%;
+        grid-area: fotog6;
+        border: 1px solid red;
+    }
+    .f7{
+        width: 99%;
+        height: 99%;
+        grid-area: fotog7;
+        border: 1px solid red;
+    }
+    .f8{
+        width: 99%;
+        height: 99%;
+        grid-area: fotog8;
+        border: 1px solid red;
+    }
+    .f9{
+        width: 99%;
+        height: 99%;
+        grid-area: fotog9;
+        border: 1px solid red;
+    }
+    .button3{
+        transition: transform 0.3s ease;
+        grid-area: but;
+        height: 45px;
+        width: 10%;
+        background-color: rgb(152, 30, 30);
+        border: white 1px solid;
+        color: white;
+        text-align: center;
+        font-size: 1.2vw;
+        font-family: BalhattanRegular;
+        margin-top: 2%;
+        margin-bottom: 3%;
+        border-radius: 15px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        background: linear-gradient(180deg, rgb(152, 30, 30) 00%, rgb(85, 17, 17) 100%);}
+    .title {
+        margin-top: 15px;
+        text-align: center;
+        font-size: 2.5vw;
+        color: white;
+        font-family: BalhattanRegular;
+    }
+    .footer {
+        background-color: black;
+        text-align: center;
+        padding: 10px;
+        font-size: 1vw;    
+        border-top: 1px solid #333;
+    }
+
+
+@media(max-width: 600px){
+    header {
+        display: grid;
+        background-color: rgb(0, 0, 0);
+        padding: 1%;
+        position: fixed;
+        width: 100%;
+        top: 0;
+        z-index: 100;
+    align-items: center;}
+    .logo {
+        height: 80%;
+        width: 20%;}
+    .title{
+        font-size: 3vw;
+    }
+    .nav {
+        font-family: BalhattanRegular;
+        color: white;
+        text-align: center;
+        font-size: 3vw;}        
+    .about{
+        align-items: center;
+        margin-top: 10px;
+        width: 100%;
+        display: grid;
+        grid-template-columns: 60% 40%;
+        grid-template-rows: 85% 15%;
+        grid-template-areas: 
+        "txt foto"
+        "but but";}
+    .button1{
+        grid-area: but;
+        height: 60%;
+        width: 20%;
+        background-color: rgb(152, 30, 30);
+        border: white 1px solid;
+        color: white;
+        text-align: center;
+        font-size: 3vw;
+        font-family: BalhattanRegular;
+        border-radius: 15px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        background: linear-gradient(180deg, rgb(152, 30, 30) 00%, rgb(85, 17, 17) 100%);}
+    .abouttext{
+        width: 100%;
+        font-size: 1.8vw;
+        grid-area: txt;}
+    .aboutimg{
+        max-width: 100%;
+        height: 100%;
+        grid-area: foto;}
+    .hero{
+        margin-top: 7%;}
+
+    .members{
+        align-items: center;
+        justify-items: center ;
+        margin-top: 10px;
+        width: 100%;
+        height: 60%;
+        display: grid;
+        grid-template-columns: 0.3fr 1fr 0.3fr 1fr 0.3fr;
+        grid-template-rows: 1fr 0.2fr 1fr;
+        grid-template-areas: 
+        ". member1 . member2 ."
+        ". . . . ."
+        ". member3 . member4 .";}
+    .member1 {
+        grid-area: member1;
+        width: 60%;
+        border-radius: 25%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: space-between;
+        border: 1px solid rgb(255, 0, 0);
+        box-shadow: 0 4px 20px rgba(255, 0, 0, 0.2);
+        background: linear-gradient(180deg, #111111 00%, #3f1111 60%, rgb(255, 0, 0) 100%);}
+    .name {
+        font-size: 2.8vw;
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;}
+    .rol {
+        text-align: center;
+        font-size: 1.5vw;
+        width: 100%;}
+    .member2 {
+        grid-area: member2;
+        width: 60%;
+        border-radius: 25%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: space-between;
+        border: 1px solid rgb(255, 0, 0);
+        box-shadow: 0 4px 20px rgba(255, 0, 0, 0.2);
+        background: linear-gradient(180deg, #111111 00%, #3f1111 60%, rgb(255, 0, 0) 100%);}
+    .member3 {
+        grid-area: member3;
+        width: 60%;
+        border-radius: 25%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: space-between;
+        border: 1px solid rgb(255, 0, 0);
+        box-shadow: 0 4px 20px rgba(255, 0, 0, 0.2);
+        background: linear-gradient(180deg, #111111 00%, #3f1111 60%, rgb(255, 0, 0) 100%);}
+    .member4 {
+        grid-area: member4;
+        width: 60%;
+        border-radius: 25%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: space-between;
+        border: 1px solid rgb(255, 0, 0);
+        box-shadow: 0 4px 20px rgba(255, 0, 0, 0.2);
+        background: linear-gradient(180deg, #111111 00%, #3f1111 60%, rgb(255, 0, 0) 100%);}
+    .albums{
+        margin-top: 10px;
+        width: 100%;
+        height: 70%;
+        display: grid;
+        grid-template-columns: 0.3fr 1fr 0.3fr 1fr 0.2fr;
+        grid-template-areas: 
+        ". alb1 . alb2 ."
+        ". alb3 . alb4 ."
+        ". alb5 . alb6 .";
+        align-items: center;
+        justify-items: center;}
+    .album1 {
+        grid-area: alb1;
+        width: 100%;
+        background-color: black;
+        text-align: center;
+        border-radius: 10%;}
+    .album2 {
+        grid-area: alb2;
+        width: 100%;
+        background-color: black;
+        text-align: center;
+        border-radius: 10%;}
+    .album3 {
+        grid-area: alb3;
+        width: 100%;
+        background-color: black;
+        text-align: center;
+        border-radius: 10%;}
+    .album4 {
+        margin-top: 10%;
+        grid-area: alb4;
+        width: 100%;
+        background-color: black;
+        text-align: center;
+        border-radius: 10%;}
+    .album5 {
+            margin-top: 10%;
+        grid-area: alb5;
+        width: 100%;
+        background-color: black;
+        text-align: center;
+        border-radius: 10%;}
+    .album6 {
+        margin-top: 10%;
+        grid-area: alb6;
+        width: 100%;
+        background-color: black;
+        text-align: center;
+        border-radius: 10%;}
+
+    .albtxt{
+        font-size: 1.5vw;
+        padding: auto;}
+    .button2{
+        grid-area: but;
+        height: 20%;
+        width: 50%;
+        background-color: rgb(152, 30, 30);
+        border: white 1px solid;
+        color: white;
+        text-align: center;
+        font-size: 3vw;
+        font-family: BalhattanRegular;
+        margin-top: 10px;
+        border-radius: 15px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        background: linear-gradient(180deg, rgb(152, 30, 30) 00%, rgb(85, 17, 17) 100%);}
+     .dates {
+        margin-top: 10px;
+        width: 100%;
+        height: 70%;
+        display: grid;
+        grid-template-columns: 0.2fr 1fr 0.2fr;
+        grid-template-rows: 1fr 0.5fr 1fr 0.5fr 1fr 0.5fr 1fr 0.5fr;
+        grid-template-areas: 
+        ". event1 ."
+        ". buttik1 ."
+        ". event2 ."
+        ". buttik2 ."
+        ". event3 ."
+        ". buttik3 ."
+        ". event4 ."
+        ". buttik4 .";
+        align-items: center;
+        justify-items: start;}
+    .event1 {
+        grid-area: event1;
+        justify-content: left;
+        align-items:baseline;
+        flex-direction: column;
+        font-size: 3.5vw;}
+    .event2 {
+        grid-area: event2;
+        justify-content: left;
+        align-items:baseline;
+        flex-direction: column;
+        font-size: 3.5vw;}
+    .event3 {
+        grid-area: event3;
+        justify-content: left;
+        align-items:baseline;
+        flex-direction: column;
+        font-size: 3.5vw;}
+    .event4 {
+        grid-area: event4;
+        justify-content: left;
+        align-items:baseline;
+        flex-direction: column;
+        font-size: 3.5vw;}
+    .ticket1{
+        grid-area: buttik1;
+        height: 70%;
+        width: 30%;
+        background-color: rgb(0, 0, 0);
+        border: rgb(255, 0, 0) 1px solid;
+        color: white;
+        text-align: center;
+        font-size: 2vw;
+        font-family: BalhattanRegular;
+        border-radius: 15px;
+        display: flex;
+        flex-direction: column;
+        background: linear-gradient(180deg, rgb(49, 49, 49) 00%, rgb(0, 0, 0) 100%);}
+    .ticket2{
+        grid-area: buttik2;
+        height: 70%;
+        width: 30%;
+        background-color: rgb(0, 0, 0);
+        border: rgb(255, 0, 0) 1px solid;
+        color: white;
+        text-align: center;
+        font-size: 2vw;
+        font-family: BalhattanRegular;
+        border-radius: 15px;
+        display: flex;
+        flex-direction: column;
+        background: linear-gradient(180deg, rgb(49, 49, 49) 00%, rgb(0, 0, 0) 100%);}
+    .ticket3{
+        grid-area: buttik3;
+        height: 70%;
+        width: 30%;
+        background-color: rgb(0, 0, 0);
+        border: rgb(255, 0, 0) 1px solid;
+        color: white;
+        text-align: center;
+        font-size: 2.5vw;
+        font-family: BalhattanRegular;
+        border-radius: 15px;
+        display: flex;
+        flex-direction: column;
+        background: linear-gradient(180deg, rgb(49, 49, 49) 00%, rgb(0, 0, 0) 100%);}
+    .ticket4{
+        grid-area: buttik4;
+        height: 70%;
+        width: 30%;
+        background-color: rgb(0, 0, 0);
+        border: rgb(255, 0, 0) 1px solid;
+        color: white;
+        text-align: center;
+        font-size: 2.5vw;
+        font-family: BalhattanRegular;
+        border-radius: 15px;
+        display: flex;
+        flex-direction: column;
+        background: linear-gradient(180deg, rgb(49, 49, 49) 00%, rgb(0, 0, 0) 100%);}
+    .button3{
+        grid-area: but;
+        height: 50%;
+        width: 50%;
+        background-color: rgb(152, 30, 30);
+        border: white 1px solid;
+        color: white;
+        text-align: center;
+        font-size: 3vw;
+        font-family: BalhattanRegular;
+        border-radius: 15px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        background: linear-gradient(180deg, rgb(152, 30, 30) 00%, rgb(85, 17, 17) 100%);}
+}
+
+@keyframes fadeIn {  
+    0% {  
+        opacity: 0;
+        transform: translateY(20px);}  
+    100% {  
+        opacity: 1;
+        transform: translateY(0);}}
+
+.nav1:hover{
+    text-shadow: 0px 0px 10px red;
+}
+.nav2:hover{
+    text-shadow: 0px 0px 10px red;
+}
+.nav3:hover{
+    text-shadow: 0px 0px 10px red;
+}
+.nav4:hover{
+    text-shadow: 0px 0px 10px red;
+}
+.nav5:hover{
+    text-shadow: 0px 0px 10px red;
+}
+
+.hero, .abouttext, .aboutimg, .members, .albums, .galery, .title, .button1, .button2, .button3, .dates{  
+    animation: fadeIn 2s ease-in-out;} 
+.button1:hover{
+    transform: scale(1.05);
+}
+.button2:hover{
+    transform: scale(1.05);
+}
+.button3:hover{
+    transform: scale(1.05);
+}
+.ticket1:hover{
+    transform: scale(1.05);
+}
+.ticket2:hover{
+    transform: scale(1.05);
+}
+.ticket3:hover{
+    transform: scale(1.05);
+}
+.ticket4:hover{
+    transform: scale(1.05);
+}
+.album1:hover{
+    transform: scale(1.05);
+}
+.album2:hover{
+    transform: scale(1.05);
+}
+.album3:hover{
+    transform: scale(1.05);
+}
+.album4:hover{
+    transform: scale(1.05);
+}
+.album5:hover{
+    transform: scale(1.05);
+}
+.album6:hover{
+    transform: scale(1.05);
+}
+    
